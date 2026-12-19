@@ -2,7 +2,9 @@
 
 **Intelligent Enterprise Workspace** · *Everything in Harmony.*
 
-![Orqelaris sign-in](screenshots/login.png)
+[**Watch the walkthrough (3:16)**](demo-video/Orqelaris-workspace-demo.mp4): from first setup to a closed request
+
+![Orqelaris sign-in](screenshots/06-sign-in.png)
 
 Orqelaris is an internal staff workspace that combines Generative AI, retrieval-augmented generation (RAG) and controlled business workflows. Employees describe a problem in plain English or Malay; the assistant finds the relevant company policy, drafts a structured request and submits it only after the employee confirms. Managers approve, IT support resolves, and administrators manage accounts, rules and security, with every step audited.
 
@@ -19,6 +21,7 @@ Individual capstone project, *Generative AI for Industry 4.0* (SHRDC), by Muhamm
 - **English and Malay.** The assistant replies in the language the user writes in; the privacy notice has an EN/BM switch.
 - **Human approval, deterministic rules.** The AI cannot approve, change roles or reset passwords. Routing and state changes follow configurable backend rules.
 - **Secure accounts.** No public registration. Admins create accounts from an approved roster with expiring one-time passwords and a forced change at first sign-in. Re-verification (password or authenticator code) for sensitive admin actions.
+- **Guided first-run setup.** One command starts everything, then a short wizard creates the first administrator, connects an AI provider and chooses a Production or Demo workspace.
 - **Privacy (PDPA).** IC numbers, card numbers, phone numbers and emails are masked before anything reaches the AI provider.
 
 ## Features by role
@@ -35,23 +38,59 @@ Across the app: Ctrl+K global search, in-app and email notifications with prefer
 
 ## Screenshots
 
-All screenshots are from a local demo copy with synthetic data.
+The images use synthetic people and data. The story images and the video run on simulated responses; the "More features" images come from a local demo copy.
+
+### Setting up a new workspace
 
 | | |
 | --- | --- |
-| ![Employee dashboard](screenshots/dashboard-employee.png) Employee dashboard (My work) | ![New-user guide](screenshots/header-guide.png) Built-in guide for new users (header "i") |
-| ![AI assistant](screenshots/assistant.png) AI assistant | ![Privacy notice before the first chat](screenshots/assistant-privacy-notice.png) Short privacy notice before the first chat |
-| ![Request detail](screenshots/request-detail.png) Request detail: progress, SLA, timeline and rating | ![Search](screenshots/search.png) Ctrl+K search |
-| ![Support dashboard](screenshots/dashboard-support.png) IT support dashboard | ![Support queue](screenshots/support-queue.png) Support queue sorted by SLA urgency |
-| ![Approval inbox](screenshots/approvals.png) Manager approval inbox | ![IT operations](screenshots/it-overview.png) IT manager: operations overview |
-| ![Assets](screenshots/assets.png) Asset inventory | ![Asset detail](screenshots/asset-detail.png) Asset detail with QR label and history |
-| ![Availability](screenshots/availability.png) Team availability: who is online or on leave | ![Availability guide](screenshots/availability-guide.png) Calendar key in its "i" guide |
-| ![Administration overview](screenshots/admin-overview.png) Administration overview | ![Users](screenshots/users.png) Users with today's status |
-| ![Roster](screenshots/roster.png) Approved staff roster | ![Re-verification](screenshots/step-up.png) Re-verification before a sensitive action |
-| ![SLA targets](screenshots/sla-targets.png) SLA targets | ![Satisfaction](screenshots/satisfaction.png) Satisfaction report |
-| ![Security and activity](screenshots/security-logs.png) Security and activity log | ![System health](screenshots/system-health.png) System health and backups |
-| ![Privacy notice in Malay](screenshots/privacy-malay.png) Privacy notice in Bahasa Melayu | ![Profile](screenshots/profile-notifications.png) Profile, password and sessions |
-| ![Mobile](screenshots/mobile-dashboard.png) Mobile layout | |
+| ![Setup code](screenshots/01-setup.png) Setup code | ![First administrator](screenshots/02-first-admin.png) First administrator |
+| ![AI provider and model](screenshots/03-ai-connection.png) AI provider and model | ![Production workspace: your own staff](screenshots/04-production.png) Production workspace: your own staff |
+| ![Demo workspace: sample staff and policies](screenshots/05-demo.png) Demo workspace: sample staff and policies | ![Setup complete](screenshots/05a-ready.png) Setup complete |
+| ![Creating an employee account](screenshots/05b-provision.png) Creating an employee account |  |
+
+### A new employee
+
+| | |
+| --- | --- |
+| ![Sign in](screenshots/06-sign-in.png) Sign in | ![First password change](screenshots/07-first-password.png) First password change |
+| ![Getting started guide](screenshots/08-getting-started.png) Getting started guide | ![Dashboard with the guide hidden](screenshots/09-show-guide.png) Dashboard with the guide hidden |
+| ![Privacy notice before the first chat](screenshots/10-privacy.png) Privacy notice before the first chat |  |
+
+### One request, from draft to closure
+
+| | |
+| --- | --- |
+| ![The AI drafts the request](screenshots/11-assistant-draft.png) The AI drafts the request | ![Submitted after confirmation](screenshots/12-submitted.png) Submitted after confirmation |
+| ![Manager approval](screenshots/13-approval.png) Manager approval | ![IT support resolves it](screenshots/14-it-support.png) IT support resolves it |
+| ![Closed request](screenshots/15-closed.png) Closed request |  |
+
+### Operations and administration
+
+| | |
+| --- | --- |
+| ![IT department overview](screenshots/16-it-overview.png) IT department overview | ![Demand and delivery](screenshots/17-demand.png) Demand and delivery |
+| ![Support workload](screenshots/18-workload.png) Support workload | ![Administration overview](screenshots/19-administration.png) Administration overview |
+| ![AI token usage](screenshots/20-usage.png) AI token usage | ![User management](screenshots/21-users.png) User management |
+
+### More features
+
+| | |
+| --- | --- |
+| ![Request detail: progress, SLA, timeline and rating](screenshots/request-detail.png) Request detail: progress, SLA, timeline and rating | ![Support queue, most urgent SLA first](screenshots/support-queue.png) Support queue, most urgent SLA first |
+| ![Manager approval inbox](screenshots/approvals.png) Manager approval inbox | ![Re-verification before a sensitive action](screenshots/step-up.png) Re-verification before a sensitive action |
+| ![Asset inventory](screenshots/assets.png) Asset inventory | ![Asset detail with QR label and history](screenshots/asset-detail.png) Asset detail with QR label and history |
+| ![Team availability: who is online or on leave](screenshots/availability.png) Team availability: who is online or on leave | ![SLA targets](screenshots/sla-targets.png) SLA targets |
+| ![Satisfaction report](screenshots/satisfaction.png) Satisfaction report | ![Security and activity log](screenshots/security-logs.png) Security and activity log |
+| ![System health and backups](screenshots/system-health.png) System health and backups | ![Privacy notice in Bahasa Melayu](screenshots/privacy-malay.png) Privacy notice in Bahasa Melayu |
+
+### On a phone
+
+<p>
+<img src="screenshots/22-mobile-sign-in.png" alt="Sign in" width="240">
+<img src="screenshots/23-mobile-guide.png" alt="Guide" width="240">
+<img src="screenshots/24-mobile-assistant.png" alt="Assistant, dark mode" width="240">
+</p>
 
 ## Architecture
 
@@ -88,7 +127,7 @@ Nuxt 4 / Vue · Python / FastAPI / Pydantic · LangGraph / LangChain · OpenAI-c
 
 | Check | Result |
 | --- | --- |
-| Automated backend tests | **530 passed** (AI tested with a scripted fake model, no network) |
+| Automated backend tests | **546 passed** (AI tested with a scripted fake model, no network) |
 | AI evaluation (70 cases, 10 in Malay) | Intent 67/70 (96%), grounded answers 14/14, field extraction 20/20 |
 | Local load test (4 workers, 10–50 virtual users) | 0 errors, about 80–99 requests/s |
 | Access control and duplicate-submission tests | All pass (role, department, ownership and assignment checks; retried and concurrent confirmations create one request) |
