@@ -2,11 +2,9 @@
 
 **Intelligent Enterprise Workspace** · *Everything in Harmony.*
 
-(
 
 https://github.com/user-attachments/assets/37614b17-dea6-48dd-abd6-9a313e11f7a9
 
-)
 
 Orqelaris is an internal staff workspace that combines Generative AI, retrieval-augmented generation (RAG) and controlled business workflows. Employees describe a problem in plain English or Malay; the assistant finds the relevant company policy, drafts a structured request and submits it only after the employee confirms. Managers approve, IT support resolves, and administrators manage accounts, rules and security, with every step audited.
 
