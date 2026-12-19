@@ -2,7 +2,7 @@
 
 **Intelligent Enterprise Workspace** · *Everything in Harmony.*
 
-![Orqelaris demo-video](
+(
 
 https://github.com/user-attachments/assets/37614b17-dea6-48dd-abd6-9a313e11f7a9
 
