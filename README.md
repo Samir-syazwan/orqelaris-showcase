@@ -127,7 +127,7 @@ Nuxt 4 / Vue · Python / FastAPI / Pydantic · LangGraph / LangChain · OpenAI-c
 
 | Check | Result |
 | --- | --- |
-| Automated backend tests | **554 passed** (AI tested with a scripted fake model, no network) |
+| Automated backend tests | **561 passed** (AI tested with a scripted fake model, no network) |
 | AI evaluation (70 cases, 10 in Malay) | Intent 67/70 (96%), grounded answers 14/14, field extraction 20/20 |
 | Local load test (4 workers, 10–50 virtual users) | 0 errors, about 80–99 requests/s |
 | Access control and duplicate-submission tests | All pass (role, department, ownership and assignment checks; retried and concurrent confirmations create one request) |
