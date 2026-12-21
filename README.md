@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/37614b17-dea6-48dd-abd6-9a313e11f7a9
 
 Orqelaris is an internal staff workspace that combines Generative AI, retrieval-augmented generation (RAG) and controlled business workflows. Employees describe a problem in plain English or Malay; the assistant finds the relevant company policy, drafts a structured request and submits it only after the employee confirms. Managers approve, IT support resolves, and administrators manage accounts, rules and security, with every step audited.
 
-> **Source code is private.** This repository is a public showcase only: features, architecture, screenshots and test results. The code is available to programme assessors on request.
+> **Free to use, closed source.** Orqelaris may be installed and used free of charge under the [licence agreement](LICENSE). Copying, changing or redistributing it is not allowed. This repository holds no source code.
 
 Individual capstone project, *Generative AI for Industry 4.0* (SHRDC), by Muhammad Samir Syazwan bin Jafri. All data shown is synthetic.
 
@@ -127,15 +127,15 @@ Nuxt 4 / Vue · Python / FastAPI / Pydantic · LangGraph / LangChain · OpenAI-c
 
 | Check | Result |
 | --- | --- |
-| Automated backend tests | **546 passed** (AI tested with a scripted fake model, no network) |
+| Automated backend tests | **554 passed** (AI tested with a scripted fake model, no network) |
 | AI evaluation (70 cases, 10 in Malay) | Intent 67/70 (96%), grounded answers 14/14, field extraction 20/20 |
 | Local load test (4 workers, 10–50 virtual users) | 0 errors, about 80–99 requests/s |
 | Access control and duplicate-submission tests | All pass (role, department, ownership and assignment checks; retried and concurrent confirmations create one request) |
 
 Limitations: the evaluation set is small and developer-written, so real-world accuracy will be lower; load tests ran on a laptop, not production hardware; security monitoring is application-level, not a full SIEM.
 
-## Contact
+## Licence
 
-Assessors who need access to the private source repository can request it from the author.
+End-User License Agreement: see [LICENSE](LICENSE). Open-source components stay under their own licences.
 
-© 2026 Muhammad Samir Syazwan bin Jafri. All rights reserved. See [LICENSE](LICENSE).
+© 2026 Muhammad Samir Syazwan bin Jafri. All rights reserved.
