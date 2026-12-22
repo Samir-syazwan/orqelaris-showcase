@@ -14,6 +14,33 @@ Individual capstone project, *Generative AI for Industry 4.0* (SHRDC), by Muhamm
 
 ---
 
+## Download
+
+**[Download Orqelaris 1.0.0](https://github.com/Samir-syazwan/orqelaris-showcase/releases/download/v1.0.0/orqelaris-1.0.0.zip)** (zip, about 196 MB) · [All release files](https://github.com/Samir-syazwan/orqelaris-showcase/releases/tag/v1.0.0)
+
+You need [Docker Desktop](https://www.docker.com/products/docker-desktop) on Windows or macOS, or Docker Engine on Linux, about 4 GB of free disk space, and an internet connection for the first start.
+
+1. Unzip the download and start Docker.
+2. In the unzipped folder, run the setup script:
+   - Windows: `powershell -ExecutionPolicy Bypass -File .\scripts\setup.ps1`
+   - macOS or Linux: `bash scripts/setup.sh`
+3. Read the [licence agreement](LICENSE) and type `YES` to accept it. Your browser then opens the setup page, where you create the administrator account. An AI provider key is optional.
+
+<details>
+<summary>Check that the download is genuine (optional)</summary>
+
+The result of the first command should match [`CHECKSUM.txt`](CHECKSUM.txt). For the signature check, first save [`orqelaris-signing-key.asc`](orqelaris-signing-key.asc) and [`orqelaris-1.0.0.zip.asc`](orqelaris-1.0.0.zip.asc) next to the zip.
+
+```powershell
+Get-FileHash .\orqelaris-1.0.0.zip -Algorithm SHA256
+gpg --import orqelaris-signing-key.asc
+gpg --verify orqelaris-1.0.0.zip.asc orqelaris-1.0.0.zip
+```
+
+Look for "Good signature" and this key fingerprint: `4537 2AF7 7869 5212 2F19 01F5 6C4B 3A65 84A5 F625`. GPG also warns that the key is not certified, because it is self-made.
+
+</details>
+
 ## Highlights
 
 - **AI assistant with citations.** Answers policy questions only from approved documents and cites the source; says so when it does not know.
